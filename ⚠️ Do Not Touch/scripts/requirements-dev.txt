@@ -1,0 +1,8 @@
+-r requirements.txt
+
+# Testing
+pytest>=8.0,<9.0
+
+# Linting / formatting (optional but recommended)
+ruff>=0.6,<0.7
+black>=24.0,<25.0
